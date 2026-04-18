@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | User Auth</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+
+        <div class="dashboard-navbar">
+            <h2>🏠 My Dashboard</h2>
+            <a href="/logout" class="btn btn-logout">Logout</a>
+        </div>
+
+        <div class="dashboard-body">
+            <div class="welcome-card">
+                <h3>👋 Welcome, <span class="username">{{ user }}</span>!</h3>
+                <p>You are successfully logged in. This is a <strong>protected page</strong> — only authenticated users can see this.</p>
+            </div>
+
+            <div class="info-cards">
+                <div class="info-card">
+                    <h4>🔐 Session Active</h4>
+                    <p>Your session is currently active and secure.</p>
+                </div>
+                <div class="info-card">
+                    <h4>🛡️ Password Hashed</h4>
+                    <p>Your password is safely stored using Werkzeug hashing.</p>
+                </div>
+                <div class="info-card">
+                    <h4>🚪 Secure Logout</h4>
+                    <p>Click logout to safely end your session.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
